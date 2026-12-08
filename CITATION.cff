@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these forecasts, results or code, please cite them as below."
+title: "Forecasting the UN General Assembly: sealed forecasts and code (December 2026)"
+authors:
+  - family-names: Karamifard
+    given-names: Ali
+    affiliation: "University of Massachusetts Dartmouth"
+date-released: 2026-11-24
+repository-code: "https://github.com/A0k0f/unga-forecasts-2026"
+license: MIT
+keywords:
+  - United Nations
+  - General Assembly
+  - roll-call voting
+  - ideal points
+  - forecasting
+  - active learning

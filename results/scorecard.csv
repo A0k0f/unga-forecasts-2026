@@ -1,0 +1,7 @@
+item,vote_date,actual,method,forecast,votes_off
+PAL-1,2026-12-01,151-8-17,My model,158-6-11,15
+PAL-1,2026-12-01,151-8-17,Copy similar past votes,157-7-11,13
+PAL-1,2026-12-01,151-8-17,Copy last time,155-10-11,12
+GOLAN,2026-12-01,138-7-30,My model,119-11-46,39
+GOLAN,2026-12-01,138-7-30,Copy similar past votes,110-8-57,56
+GOLAN,2026-12-01,138-7-30,Copy last time,102-11-62,72
